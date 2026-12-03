@@ -1,0 +1,13 @@
+{
+  "name": "poolsignal",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "engines": {"node": ">=22.14"},
+  "scripts": {
+    "dev": "node scripts/serve.mjs",
+    "capture": "node --env-file-if-exists=.env.local scripts/capture.mjs",
+    "test": "node --test",
+    "build": "node scripts/build.mjs"
+  }
+}
