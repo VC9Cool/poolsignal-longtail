@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="theme-color" content="#09111a">
+    <meta name="description" content="Inspect wallet concentration and rapid reversals in Solana DEX trading pools.">
+    <link rel="icon" href="data:,">
+    <link rel="stylesheet" href="./style.css">
+    <title>PoolSignal | Solana DEX research</title>
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="shell topbar-inner">
+        <a class="brand" href="./"><span class="brand-mark" aria-hidden="true"><i></i><i></i><i></i></span>PoolSignal</a>
+        <nav aria-label="Main navigation"><a href="#pools">Pools</a><a href="#method">Method</a></nav>
+        <div class="status" id="snapshot-status"><span class="status-dot"></span><span>Loading snapshot</span></div>
+      </div>
+    </header>
+
+    <main class="shell" id="main">
+      <section class="intro" aria-labelledby="page-title">
+        <div class="intro-copy">
+          <p class="network"><i aria-hidden="true"></i>Solana mainnet</p>
+          <h1 id="page-title">Solana pool activity</h1>
+          <p>See when a few addresses dominate trading, and when the same address rapidly trades the other way.</p>
+        </div>
+        <dl class="summary" aria-label="Snapshot coverage">
+          <div><dt>Pools in view</dt><dd id="pool-total">–</dd></div>
+          <div><dt>Scored pools</dt><dd id="scored-total">–</dd></div>
+          <div><dt>Mints checked</dt><dd id="mint-total">–</dd></div>
+        </dl>
+      </section>
+
+      <div class="error-message" id="load-error" role="alert" hidden></div>
+
+      <div class="workbench" id="pools">
+        <section class="panel explorer" aria-labelledby="explorer-title">
+          <div class="panel-head explorer-head">
+            <div class="heading-row"><h2 id="explorer-title">Pool explorer</h2><button class="sort" type="button" id="sort-pools" aria-label="Change pool sort order">By score</button></div>
+            <label class="search"><span class="magnifier" aria-hidden="true"></span><span class="sr-only">Find a pool by token or address</span><input id="pool-search" type="search" placeholder="Token or pool address" autocomplete="off"></label>
+            <div class="segments" aria-label="Pool views">
+              <button type="button" class="segment" data-segment="All" aria-pressed="true">All pools</button>
+              <button type="button" class="segment" data-segment="Trending" aria-pressed="false">Trending</button>
+              <button type="button" class="segment" data-segment="New" aria-pressed="false">New pools</button>
+            </div>
+          </div>
+          <div class="column-labels list-grid" aria-hidden="true"><span>Trading pool</span><span>24h volume</span><span>Score</span></div>
+          <div class="pool-list" id="pool-list" aria-label="Trading pools"></div>
+          <div class="explorer-footer"><span id="visible-count" role="status">Awaiting data</span><a href="https://www.coingecko.com/en/api" rel="noopener noreferrer" target="_blank">Market data by CoinGecko</a></div>
+        </section>
+
+        <section class="panel detail" id="details" aria-labelledby="pool-title">
+          <div class="panel-head detail-head">
+            <div class="pool-identity"><span class="token-mark large" id="token-mark" aria-hidden="true">–</span><div><h2 id="pool-title">Select a pool</h2><div class="pool-meta"><span id="pool-venue">Solana DEX</span><span class="address" id="pool-address"></span></div></div></div>
+            <div class="detail-actions"><button class="quiet-button" id="copy-address" type="button" disabled>Copy address</button><a class="quiet-button explorer-link" id="solscan-link" href="https://solscan.io" target="_blank" rel="noopener noreferrer">Solscan</a></div>
+          </div>
+
+          <div class="detail-body">
+            <section class="score-card" aria-label="Observed activity score">
+              <div class="score-value"><span id="detail-score">–</span><span>/ 100</span></div>
+              <div class="score-reading">
+                <div class="score-label"><strong>Activity concentration</strong><span class="level" id="detail-level">Awaiting sample</span></div>
+                <div class="score-scale" aria-hidden="true"><span id="score-fill"></span></div>
+                <div class="scale-labels" aria-hidden="true"><span>Lower</span><span>Higher</span></div>
+              </div>
+            </section>
+            <p class="sample" id="sample-caption" role="status">Select a pool to inspect its observed trade sample.</p>
+            <p class="rollup-note" id="rollup-note" hidden></p>
+
+            <dl class="signals">
+              <div><dt>Top 3 addresses</dt><dd id="top-share">–</dd><span>Share of attributed volume</span></div>
+              <div><dt>Rapid reversals</dt><dd id="flip-share">–</dd><span id="flip-count">Matched opposite swaps</span></div>
+              <div><dt>Pool liquidity</dt><dd id="liquidity">–</dd><span id="market-context">Current reserves in USD</span></div>
+            </dl>
+
+            <section class="chart-block" aria-labelledby="activity-title">
+              <div class="heading-row chart-head"><h3 id="activity-title">Sampled trade activity</h3><div class="legend" aria-label="Chart legend"><span><i class="buy-dot"></i>Buy</span><span><i class="sell-dot"></i>Sell</span></div></div>
+              <div class="chart-region"><div class="chart-axis" aria-hidden="true"><span id="axis-top">–</span><span>$0</span><span id="axis-bottom">–</span></div><div class="chart" id="activity-chart" aria-label="Buy and sell volume by time bucket"></div></div>
+              <div class="chart-times"><span id="first-time">–</span><span id="last-time">–</span></div>
+            </section>
+
+            <div class="evidence">
+              <section aria-labelledby="wallet-title"><h3 id="wallet-title">Largest observed traders</h3><ul id="wallet-list" class="wallets"></ul></section>
+              <section aria-labelledby="mint-title"><h3 id="mint-title">On-chain mint controls</h3><dl class="mints"><div><dt>Mint authority</dt><dd id="mint-auth">–</dd></div><div><dt>Freeze authority</dt><dd id="freeze-auth">–</dd></div></dl><p class="slot" id="rpc-slot">Solana mainnet RPC</p><p class="slot" id="mint-extensions"></p></section>
+            </div>
+            <p class="sr-only" id="copy-status" role="status"></p>
+          </div>
+        </section>
+      </div>
+
+      <section class="method panel" id="method" aria-labelledby="method-title">
+        <details><summary id="method-title">Method and coverage</summary>
+          <div class="method-inner">
+            <p>The activity score assigns 60% weight to the three largest addresses’ share of attributed volume and 40% to volume in rapid two-way pairs. A score requires at least 20 address-attributed swaps and addresses for at least 80% of sampled volume.</p>
+            <p>A pair uses opposite-side swaps from distinct transactions by the same address within five minutes. Amounts must be within 25% of the larger swap, and each swap enters at most one pair.</p>
+            <p>Every score uses the same 30-minute window. To receive a score, a pool must already have existed at the start of the window. PoolSignal reads recent CoinGecko swaps by cursor, up to five pages of 300 trades per pool. Pools with incomplete coverage stay visible and unscored. CoinGecko reports 24-hour market activity separately. Solana RPC supplies current base-token mint controls. Trading intent requires further evidence.</p>
+            <a href="https://docs.coingecko.com/reference/pool-trades-contract-address" target="_blank" rel="noopener noreferrer">CoinGecko trade sample documentation</a>
+          </div>
+        </details>
+      </section>
+    </main>
+    <script type="module" src="./app.js"></script>
+  </body>
+</html>
