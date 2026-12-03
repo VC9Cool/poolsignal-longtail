@@ -1,0 +1,1785 @@
+{
+  "version": 1,
+  "mode": "live",
+  "asOf": "2026-12-03T11:44:24.729Z",
+  "windowStart": "2026-12-03T11:14:24.729Z",
+  "windowMinutes": 30,
+  "tradePageLimit": 5,
+  "source": "CoinGecko API",
+  "chain": "Solana mainnet",
+  "rpcSlot": 476958589,
+  "rpcStatus": "ok",
+  "rules": {
+    "minAttributedTrades": 20,
+    "minAttributedShare": 0.8,
+    "reversalMinutes": 5,
+    "maxSizeDifference": 0.25,
+    "concentrationWeight": 0.6,
+    "reversalWeight": 0.4
+  },
+  "pools": [
+    {
+      "address": "3xwCGDWimy9xYBiWBbjwfhsSMsVbVdGMFeapBBbve391",
+      "name": "Warren / BRK.Bx",
+      "baseSymbol": "Warren",
+      "quoteSymbol": "BRK.Bx",
+      "baseMint": "F48FcVZSX7yj17mN8ig4GQKY6gM4QK3gzRgxTrTegam4",
+      "venue": "Raydium",
+      "segment": "Trending",
+      "createdAt": "2026-12-01T23:17:45Z",
+      "liquidityUsd": 69169.4533,
+      "volume24h": 2324844.92940664,
+      "swaps24h": 40517,
+      "traders24h": 8937,
+      "metrics": {
+        "score": 18,
+        "tradeCount": 85,
+        "attributedCount": 85,
+        "attributedShare": 1,
+        "walletCount": 66,
+        "notionalUsd": 3319.470629638747,
+        "topThreeShare": 0.2939945510978315,
+        "reversalShare": 0,
+        "pairCount": 0,
+        "topWallets": [
+          {
+            "address": "2WiDcXAhMSzybGUsSjz4xN2K5xEPcpKCy8u8T4Nko5Gx",
+            "usd": 372.4097907414193,
+            "trades": 1,
+            "share": 0.11218951221205656
+          },
+          {
+            "address": "APkGv3PxJWbTNc7x5mPGUhNdnq95HH4p2qzxBMj3fjYY",
+            "usd": 347.59906350707524,
+            "trades": 1,
+            "share": 0.1047152098299794
+          },
+          {
+            "address": "B33mThE7LXgKzv6zxdrdFvMH4dYLJhT6SUrinJWk6bKP",
+            "usd": 255.89742339458493,
+            "trades": 1,
+            "share": 0.07708982905579552
+          }
+        ],
+        "examples": [],
+        "firstTrade": "2026-12-03T11:14:32.000Z",
+        "lastTrade": "2026-12-03T11:43:29.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 0.006418594431048768,
+            "sell": 70.84285519455284
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 3.169606131391254,
+            "sell": 12.076394494221267
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 4.041753706531165,
+            "sell": 250.87482891602144
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 0.04856953866696627,
+            "sell": 340.12677450790017
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 171.28609008320723,
+            "sell": 105.0265877152008
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 54.649183440001835,
+            "sell": 395.0375116015024
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 60.48113399051901,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 1.678805051146622,
+            "sell": 37.97469764093664
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 0.6432618095985063,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 196.15099509645017,
+            "sell": 55.43617470054579
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 12.787821457302195,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 19.99766266614945,
+            "sell": 45.17100571597079
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 79.42696654778092,
+            "sell": 149.30308540511592
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 57.43335738394809,
+            "sell": 75.38131095703758
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 648.9314502044042,
+            "sell": 449.45418513983543
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 0.03787178124697323,
+            "sell": 21.994270167130107
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "SPL Token",
+        "extensions": []
+      }
+    },
+    {
+      "address": "uGJxymSRLaYrFMk2PKM4x9Q2oCFmYt3cKaQDvtcjwBU",
+      "name": "Jellykit / SOL",
+      "baseSymbol": "Jellykit",
+      "quoteSymbol": "SOL",
+      "baseMint": "As3rxG4S3zAfWiKfxdJmZNP2YERkif94yio9MZ7Jpump",
+      "venue": "PumpSwap",
+      "segment": "Trending",
+      "createdAt": "2026-12-02T07:46:35Z",
+      "liquidityUsd": 36910.3161,
+      "volume24h": 3324907.90760232,
+      "swaps24h": 58552,
+      "traders24h": 10771,
+      "metrics": {
+        "score": 13,
+        "tradeCount": 315,
+        "attributedCount": 315,
+        "attributedShare": 1,
+        "walletCount": 208,
+        "notionalUsd": 12690.760710746497,
+        "topThreeShare": 0.17878716952007825,
+        "reversalShare": 0.04863128926392235,
+        "pairCount": 3,
+        "topWallets": [
+          {
+            "address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+            "usd": 1088.3844019093083,
+            "trades": 23,
+            "share": 0.08576195129009624
+          },
+          {
+            "address": "EmoFyWkewuArSfUyYHCemjp8NtigtUgkSc8kdod25XBC",
+            "usd": 631.5434766963338,
+            "trades": 1,
+            "share": 0.04976403630095591
+          },
+          {
+            "address": "kEFiAX3jo5NmemysQov342TZ9mGh6yp92GDRjhA8XDf",
+            "usd": 549.0173079253411,
+            "trades": 3,
+            "share": 0.04326118192902613
+          }
+        ],
+        "examples": [
+          {
+            "address": "kEFiAX3jo5NmemysQov342TZ9mGh6yp92GDRjhA8XDf",
+            "elapsedSeconds": 277,
+            "usd": 368.1224909635151
+          },
+          {
+            "address": "4qjJk15dcsufMsRVp2B3GPgq2iPL19sKNvGMVYL146K7",
+            "elapsedSeconds": 167,
+            "usd": 211.34411959150054
+          }
+        ],
+        "firstTrade": "2026-12-03T11:14:26.000Z",
+        "lastTrade": "2026-12-03T11:44:09.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 610.0104576767255,
+            "sell": 885.7938123241508
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 990.2057086074363,
+            "sell": 1085.769712796724
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 1041.2968858785648,
+            "sell": 642.3352522784719
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 939.7092549656505,
+            "sell": 369.8722630963546
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 756.8522607958195,
+            "sell": 819.27414398525
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 145.3824100157069,
+            "sell": 96.37781545181693
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 47.08448664338075,
+            "sell": 446.3611805317143
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 374.51241899482875,
+            "sell": 78.72080788840096
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 118.04424479913858,
+            "sell": 428.5578966094967
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 203.0639525521763,
+            "sell": 149.4425303492064
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 306.03009707951514,
+            "sell": 190.85543565915842
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 400.9589692468195,
+            "sell": 120.7047617791976
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 49.97271242274559,
+            "sell": 193.67768770046183
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 564.8969216570814,
+            "sell": 344.4396102077364
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 32.17539581719952,
+            "sell": 66.10754398818712
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 58.39243111796986,
+            "sell": 133.881647829408
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "zxTpi4BtaWX3mgdAPoezkMD1hxx8CdeCfrqXMWvSCLX",
+      "name": "STONK / SOL",
+      "baseSymbol": "STONK",
+      "quoteSymbol": "SOL",
+      "baseMint": "6GmAFSYs4gk3FDao5FzzySQpPZaWsa4rUJHacpMpUNgx",
+      "venue": "Meteora",
+      "segment": "Trending",
+      "createdAt": "2026-08-12T10:51:40Z",
+      "liquidityUsd": 521912.7418,
+      "volume24h": 10406823.0656121,
+      "swaps24h": 112446,
+      "traders24h": 15443,
+      "metrics": {
+        "score": 21,
+        "tradeCount": 766,
+        "attributedCount": 766,
+        "attributedShare": 1,
+        "walletCount": 232,
+        "notionalUsd": 75358.04507696946,
+        "topThreeShare": 0.3360394338996713,
+        "reversalShare": 0.011492304246924816,
+        "pairCount": 9,
+        "topWallets": [
+          {
+            "address": "2Trxm1MjSkJeGaYHgAZ4NVbHCkj7vjPKaFtD22sUG5fE",
+            "usd": 10881.435753414753,
+            "trades": 109,
+            "share": 0.1443964707723062
+          },
+          {
+            "address": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+            "usd": 7416.837175243865,
+            "trades": 32,
+            "share": 0.09842130548461589
+          },
+          {
+            "address": "5vMCiLYcbH3SYyqnJmQJHS9CoEvEUwV73fHFo5n9Tnsk",
+            "usd": 7025.00187879211,
+            "trades": 8,
+            "share": 0.09322165764274921
+          }
+        ],
+        "examples": [
+          {
+            "address": "FJx61bqznoVfVDFoujYGgJoJsJq4DxDQ8K3YG5kgRm6G",
+            "elapsedSeconds": 105,
+            "usd": 225.12632269062246
+          },
+          {
+            "address": "FJx61bqznoVfVDFoujYGgJoJsJq4DxDQ8K3YG5kgRm6G",
+            "elapsedSeconds": 83,
+            "usd": 224.956927167777
+          }
+        ],
+        "firstTrade": "2026-12-03T11:14:26.000Z",
+        "lastTrade": "2026-12-03T11:44:12.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 4425.381709198653,
+            "sell": 1725.4252164867087
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 1394.1573909569115,
+            "sell": 3597.184513126359
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 871.4857355266712,
+            "sell": 625.0101622287166
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 469.2008547212925,
+            "sell": 2784.1816479364034
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 12674.060345788184,
+            "sell": 6202.85149255332
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 1541.4995198927622,
+            "sell": 3594.026757460273
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 865.4911024357315,
+            "sell": 1263.335764323532
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 1594.398878790606,
+            "sell": 3462.673755924871
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 1617.2100338542775,
+            "sell": 3412.481619400522
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 1287.8433496197642,
+            "sell": 2237.1811794704636
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 540.1089240790628,
+            "sell": 776.6299956400703
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 2083.9130910469935,
+            "sell": 2768.4482876212082
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 37.70942486747221,
+            "sell": 1486.3259832722335
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 5708.944801736966,
+            "sell": 2231.479879504732
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 2188.1091615593045,
+            "sell": 1363.0694531666984
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 7.318197996522874,
+            "sell": 520.9068467821684
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "SPL Token",
+        "extensions": []
+      }
+    },
+    {
+      "address": "Fe7bpDYCs74GqiCUF14HwgUMToPKV1d9mDYVX5BTohFr",
+      "name": "CLAUDIA / SOL",
+      "baseSymbol": "CLAUDIA",
+      "quoteSymbol": "SOL",
+      "baseMint": "2j5SaS7xy776qCBpyPQbZjyQSAtKiFgrwjfErthnW2ZM",
+      "venue": "PumpSwap",
+      "segment": "Trending",
+      "createdAt": "2026-10-07T01:44:30Z",
+      "liquidityUsd": 464142.7617,
+      "volume24h": 2844161.52462573,
+      "swaps24h": 22209,
+      "traders24h": 4599,
+      "metrics": {
+        "score": 18,
+        "tradeCount": 248,
+        "attributedCount": 248,
+        "attributedShare": 1,
+        "walletCount": 160,
+        "notionalUsd": 17152.073884612764,
+        "topThreeShare": 0.29992145031572914,
+        "reversalShare": 0.010757091004584315,
+        "pairCount": 4,
+        "topWallets": [
+          {
+            "address": "9nXDunV8eNvYSVys7JSBkm2hz9Q79Q3EYeko19srVeMC",
+            "usd": 2096.3008809574267,
+            "trades": 25,
+            "share": 0.12221850809761446
+          },
+          {
+            "address": "4B3K8mM2dP7Aq8DxXVZtdeoTUWfCVAYEuvHAVcxsPe5g",
+            "usd": 1801.4092708401154,
+            "trades": 2,
+            "share": 0.10502574108290026
+          },
+          {
+            "address": "BXMnCbPsDpEZPP91RVK6YrKAiu3t4MUwW5weXwvm9Th4",
+            "usd": 1246.5647235980596,
+            "trades": 1,
+            "share": 0.07267720113521438
+          }
+        ],
+        "examples": [
+          {
+            "address": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+            "elapsedSeconds": 8,
+            "usd": 160.62100575607195
+          },
+          {
+            "address": "FoWsmW7VhXsKFbiwbmtbALmsXuLHKgCFhcWK4YqPhikb",
+            "elapsedSeconds": 3,
+            "usd": 19.899814132996532
+          }
+        ],
+        "firstTrade": "2026-12-03T11:14:31.000Z",
+        "lastTrade": "2026-12-03T11:44:16.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 146.781093993927,
+            "sell": 167.8198804001508
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 254.30173430126194,
+            "sell": 46.45450601746152
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 1077.0329145812584,
+            "sell": 609.3680827977096
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 1319.3211866842457,
+            "sell": 531.8064704186432
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 1251.8736349143257,
+            "sell": 977.9186681172347
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 124.79941537454728,
+            "sell": 142.21412996871356
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 1127.7086699653337,
+            "sell": 890.3589640691509
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 345.90268125271353,
+            "sell": 405.8504238607979
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 1205.3426545631087,
+            "sell": 1024.5690935612165
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 198.61467168828233,
+            "sell": 315.370150164903
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 26.732932937509265,
+            "sell": 616.0175914084974
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 1206.3382654468205,
+            "sell": 12.901472384365402
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 162.04895259173077,
+            "sell": 227.48505345043148
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 61.95649378564041,
+            "sell": 601.3809893896749
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 261.3072982100137,
+            "sell": 45.73056815141105
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 1406.00317137872,
+            "sell": 360.7620687829613
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "B4VFURUHHzyt8YzBGBV9jiarBvjh1EbMAbRNBnNqaxUD",
+      "name": "SI / NVDAx",
+      "baseSymbol": "SI",
+      "quoteSymbol": "NVDAx",
+      "baseMint": "DEW9dSN6QpWyNthphCpMmAbZP1Q4cEKR9xQXAri98WDP",
+      "venue": "Raydium",
+      "segment": "Trending",
+      "createdAt": "2026-09-21T15:45:01Z",
+      "liquidityUsd": 522609.526,
+      "volume24h": 1578871.17837515,
+      "swaps24h": 4035,
+      "traders24h": 1517,
+      "metrics": {
+        "score": 33,
+        "tradeCount": 44,
+        "attributedCount": 44,
+        "attributedShare": 1,
+        "walletCount": 31,
+        "notionalUsd": 11112.20062453214,
+        "topThreeShare": 0.5501397535333878,
+        "reversalShare": 0,
+        "pairCount": 0,
+        "topWallets": [
+          {
+            "address": "75FKPNEm1SKgLE6fJ6yKusLLFoqZySh3U4tig2QGWbXG",
+            "usd": 2597.8943465822485,
+            "trades": 1,
+            "share": 0.23378756687014263
+          },
+          {
+            "address": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+            "usd": 2280.009699363268,
+            "trades": 5,
+            "share": 0.2051807536960541
+          },
+          {
+            "address": "HLwrXTmg4LKuPdiWSCAyfKX71cjxzBWjshYomqQjqnBa",
+            "usd": 1235.3592668481544,
+            "trades": 1,
+            "share": 0.11117143296719115
+          }
+        ],
+        "examples": [],
+        "firstTrade": "2026-12-03T11:14:40.000Z",
+        "lastTrade": "2026-12-03T11:42:38.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 62.162536987643534,
+            "sell": 1644.7672868678703
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 0,
+            "sell": 555.8328681519563
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 0,
+            "sell": 955.4433208876289
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 72.29125996092276,
+            "sell": 1206.932505604714
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 295.316704194235,
+            "sell": 1111.4599538588252
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 0,
+            "sell": 185.56546385631327
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 0,
+            "sell": 116.09317658563612
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 1648.724293379373,
+            "sell": 49.845646342552804
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 0,
+            "sell": 62.71743913963317
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 0,
+            "sell": 370.6056300697596
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 2597.8943465822485,
+            "sell": 125.39161433241765
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 0,
+            "sell": 51.15657773040959
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "transferFeeConfig",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "6qUUCwD9fyRafora8XVmdApQBxCkbUiZTMkcYD47rWsS",
+      "name": "PQC / SOL",
+      "baseSymbol": "PQC",
+      "quoteSymbol": "SOL",
+      "baseMint": "7K52aYQW9rWGjwZmQ7o2d1P6E7bji6hSMsqaLy5EcxLh",
+      "venue": "PumpSwap",
+      "segment": "Trending",
+      "createdAt": "2026-10-08T02:44:04Z",
+      "liquidityUsd": 80362.021,
+      "volume24h": 2026481.80075274,
+      "swaps24h": 24885,
+      "traders24h": 4170,
+      "metrics": {
+        "score": 18,
+        "tradeCount": 1437,
+        "attributedCount": 1437,
+        "attributedShare": 1,
+        "walletCount": 521,
+        "notionalUsd": 101738.62618590739,
+        "topThreeShare": 0.24301405609419496,
+        "reversalShare": 0.08690711219028355,
+        "pairCount": 67,
+        "topWallets": [
+          {
+            "address": "AgmLJBMDCqWynYnQiPCuj9ewsNNsBJXyzoUhD9LJzN51",
+            "usd": 16364.998154064673,
+            "trades": 103,
+            "share": 0.16085334319495181
+          },
+          {
+            "address": "89NZbBPyfuBrYt1v7wNKWh3ZZShX1SD3sm7A4HRbei4b",
+            "usd": 4348.61983242797,
+            "trades": 43,
+            "share": 0.04274305635385444
+          },
+          {
+            "address": "BzvwuBtneyP4n9VDew4FyH8QuZw6m441xZniUWHvg7yy",
+            "usd": 4010.298224395785,
+            "trades": 23,
+            "share": 0.03941765654538869
+          }
+        ],
+        "examples": [
+          {
+            "address": "FceeFqWty5UKSJ36Ju8NzcWaTigkiFfCZSDv5LYZm3jW",
+            "elapsedSeconds": 195,
+            "usd": 1570.2018952283715
+          },
+          {
+            "address": "FnEKZqjwLvUDWs19VxsnTakJeEbtHPwLRRafDfb9mLi1",
+            "elapsedSeconds": 166,
+            "usd": 1032.5849588123035
+          }
+        ],
+        "firstTrade": "2026-12-03T11:14:25.000Z",
+        "lastTrade": "2026-12-03T11:44:15.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 5315.31577136563,
+            "sell": 5135.900377533042
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 5397.078841236637,
+            "sell": 6303.1619894150535
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 3021.1511531656597,
+            "sell": 3341.541976067184
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 5622.8015141814,
+            "sell": 5881.2120030048445
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 3969.397350329942,
+            "sell": 5505.356306645724
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 2934.8548555950215,
+            "sell": 1487.879323317503
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 3092.736755911221,
+            "sell": 4336.978651922485
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 1540.1713976692024,
+            "sell": 2577.245676317658
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 1878.211161110147,
+            "sell": 1700.266392508959
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 906.8355890940097,
+            "sell": 610.1957873621353
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 1807.0242489306036,
+            "sell": 3515.5965909626116
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 3629.8084615873227,
+            "sell": 5160.427921135405
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 1585.2977409414332,
+            "sell": 580.4272589440677
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 1739.8169782744183,
+            "sell": 2024.2361921301883
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 6074.259590336809,
+            "sell": 2422.1247336218617
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 553.6986279260938,
+            "sell": 2087.614967363114
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "HMzvsEEmtzHhvZNw9uwbaG85HCTmFnkbhzUx16cy7ca3",
+      "name": "CATE / SOL",
+      "baseSymbol": "CATE",
+      "quoteSymbol": "SOL",
+      "baseMint": "Ai66LHZG9MCzg1WKdawwqduVAXpNDUuV8M3uyq5ppump",
+      "venue": "PumpSwap",
+      "segment": "Trending",
+      "createdAt": "2026-07-26T16:32:43Z",
+      "liquidityUsd": 1258722.8692,
+      "volume24h": 997442.542508952,
+      "swaps24h": 9008,
+      "traders24h": 2346,
+      "metrics": {
+        "score": 32,
+        "tradeCount": 57,
+        "attributedCount": 57,
+        "attributedShare": 1,
+        "walletCount": 39,
+        "notionalUsd": 6072.819693932548,
+        "topThreeShare": 0.48110912870788275,
+        "reversalShare": 0.08777323139289477,
+        "pairCount": 2,
+        "topWallets": [
+          {
+            "address": "dmuXAmcXJcdNuK264vsJQNBpVBPAx4JLujBzBMahJ6C",
+            "usd": 1639.1659721861813,
+            "trades": 1,
+            "share": 0.2699184324250395
+          },
+          {
+            "address": "HwKnpi27bYAS3AaVzJ1j7udTcthLREZfMMEK2Tc9TNY",
+            "usd": 684.6961401761607,
+            "trades": 3,
+            "share": 0.11274764848695437
+          },
+          {
+            "address": "8EeKQVKHZNTxFMkzAfbtmn4w5A4MbJTJuRXzPthfunap",
+            "usd": 597.8268793856174,
+            "trades": 2,
+            "share": 0.09844304779588893
+          }
+        ],
+        "examples": [
+          {
+            "address": "HwKnpi27bYAS3AaVzJ1j7udTcthLREZfMMEK2Tc9TNY",
+            "elapsedSeconds": 66,
+            "usd": 531.0421405031916
+          },
+          {
+            "address": "FHpcNSe6tb2n15bAdq4BkeYWGyZKFD7yLYrH92ng7wCT",
+            "elapsedSeconds": 225,
+            "usd": 1.9888676996783339
+          }
+        ],
+        "firstTrade": "2026-12-03T11:14:36.000Z",
+        "lastTrade": "2026-12-03T11:44:17.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 49.83903057116892,
+            "sell": 0.07865682011077847
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 10.892870956057296,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 0,
+            "sell": 13.74456787148912
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 0,
+            "sell": 141.22681372327193
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 506.6607923987991,
+            "sell": 560.0089536144278
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 53.30371206994136,
+            "sell": 602.0184828675958
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 73.97721812886363,
+            "sell": 11.94869578611614
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 214.49462669593416,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 1711.3664854274245,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 122.65033121605481,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 276.2991433303108,
+            "sell": 789.459862016186
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 152.57531298799836,
+            "sell": 3.2073444398604725
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 119.56894870728944,
+            "sell": 196.6022006157124
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 437.89927462692384,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 24.00560325429395,
+            "sell": 0.9907658067167958
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "4a4WEZF5XQoRYBW7JDUcHiGUP4dhSBd5VrgWoTbg1fQB",
+      "name": "TERMINUS / SPCXx",
+      "baseSymbol": "TERMINUS",
+      "quoteSymbol": "SPCXx",
+      "baseMint": "6aPXErchjfESVWejxNu4JWM4xdzCMSwooXtgZDrR4rtR",
+      "venue": "Raydium",
+      "segment": "Trending",
+      "createdAt": "2026-12-02T20:57:16Z",
+      "liquidityUsd": 33835.3742,
+      "volume24h": 2113311.44566228,
+      "swaps24h": 46912,
+      "traders24h": 8720,
+      "metrics": {
+        "score": 14,
+        "tradeCount": 158,
+        "attributedCount": 158,
+        "attributedShare": 1,
+        "walletCount": 117,
+        "notionalUsd": 5348.806373848829,
+        "topThreeShare": 0.19066311332767247,
+        "reversalShare": 0.07225607468209126,
+        "pairCount": 4,
+        "topWallets": [
+          {
+            "address": "EcoZM2PRKXJ1LHRUNnyToeAY1sdeVAUfv4dASgDHZegp",
+            "usd": 391.0963961932338,
+            "trades": 1,
+            "share": 0.07311844341671568
+          },
+          {
+            "address": "8zkgFGVZrDLieViwqiXFCydSX6WL5hsxmUu55yBdsNsZ",
+            "usd": 325.33415121098494,
+            "trades": 1,
+            "share": 0.06082369195519877
+          },
+          {
+            "address": "3d5w2uuo1CCETxcng4SUVCSFa3G7d82vfPhpgqc7GuLx",
+            "usd": 303.38952842069745,
+            "trades": 2,
+            "share": 0.05672097795575803
+          }
+        ],
+        "examples": [
+          {
+            "address": "9fpbvL6mw7XRqNrN3sBKZtxGyBDgqDodgDu2PpRm17VW",
+            "elapsedSeconds": 279,
+            "usd": 172.47685398852047
+          },
+          {
+            "address": "9fcMp3GNGnd3qTn4krE399UYEsUNfkVsXQvo8np47NGW",
+            "elapsedSeconds": 175,
+            "usd": 121.06607405361154
+          }
+        ],
+        "firstTrade": "2026-12-03T11:14:36.000Z",
+        "lastTrade": "2026-12-03T11:43:53.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 117.52549098798882,
+            "sell": 149.06591875060633
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 114.63715720066506,
+            "sell": 4.656279501690809
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 49.20572290978245,
+            "sell": 296.9730280238506
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 103.93425431971727,
+            "sell": 252.76491318656386
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 51.58246265849504,
+            "sell": 46.5218693993078
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 216.67964348902572,
+            "sell": 287.6220311363663
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 59.91182347354878,
+            "sell": 167.74866821583473
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 101.70600687865154,
+            "sell": 42.337279380251914
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 156.4582797878487,
+            "sell": 179.94671190481904
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 129.19685785528335,
+            "sell": 36.538261461620294
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 1036.832492829571,
+            "sell": 271.92820293768875
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 457.3576647977383,
+            "sell": 209.81786735851608
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 6.595107633872561,
+            "sell": 91.2856699343714
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 115.5581589128532,
+            "sell": 230.45713794836738
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 32.69741930880488,
+            "sell": 38.61943518282782
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 258.3972938944185,
+            "sell": 34.24726258787982
+          }
+        ]
+      },
+      "status": "ok",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "transferFeeConfig",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "G4SsMe5Ac1pu93H3h8TPGdFmjvCkmZPFZfG5YJdUkM5E",
+      "name": "Q / SOL",
+      "baseSymbol": "Q",
+      "quoteSymbol": "SOL",
+      "baseMint": "6jJVCF8fXHg6NZd5DWcnVGarcSbjzLypN8wiREtNDWw3",
+      "venue": "Pump.fun",
+      "segment": "New",
+      "createdAt": "2026-12-03T11:44:06Z",
+      "liquidityUsd": 2191.86363872515,
+      "volume24h": 80.7741081144,
+      "swaps24h": 1,
+      "traders24h": 1,
+      "metrics": {
+        "score": null,
+        "tradeCount": 4,
+        "attributedCount": 4,
+        "attributedShare": 1,
+        "walletCount": 4,
+        "notionalUsd": 368.663041278493,
+        "topThreeShare": 0.9760088852143389,
+        "reversalShare": 0,
+        "pairCount": 0,
+        "topWallets": [
+          {
+            "address": "3HcBRzsgLUpYxFkMnbzUajaGC7pnZLxvRoqAfoWKar95",
+            "usd": 157.9444562096472,
+            "trades": 1,
+            "share": 0.4284249803340982
+          },
+          {
+            "address": "GpnJ8GDjqsrQzmybmeTicBSkohrRiruZddWBs4tbPMq2",
+            "usd": 121.09983961389712,
+            "trades": 1,
+            "share": 0.3284838078531899
+          },
+          {
+            "address": "CjN3JLvKpX5ZBQLSSu3pzhYUpBCrAPHdHR9xJd5i3ki5",
+            "usd": 80.77410811440548,
+            "trades": 1,
+            "share": 0.21910009702705088
+          }
+        ],
+        "examples": [],
+        "firstTrade": "2026-12-03T11:44:06.000Z",
+        "lastTrade": "2026-12-03T11:44:22.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 247.56320166459588,
+            "sell": 121.09983961389712
+          }
+        ]
+      },
+      "status": "age-gap",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "AS9hmrhNHDBaXjWveC3VGe21b3c8QeiZ3xYwqaroQXRK",
+      "name": "INUX / SOL",
+      "baseSymbol": "INUX",
+      "quoteSymbol": "SOL",
+      "baseMint": "5LgMm7s2QXPGJWPFix7g3Ebyq6NPE9L83GgueBzpump",
+      "venue": "Pump.fun",
+      "segment": "New",
+      "createdAt": "2026-12-03T11:44:00Z",
+      "liquidityUsd": 1776.85538484579,
+      "volume24h": 4.4548536902,
+      "swaps24h": 4,
+      "traders24h": 1,
+      "metrics": {
+        "score": null,
+        "tradeCount": 12,
+        "attributedCount": 12,
+        "attributedShare": 1,
+        "walletCount": 1,
+        "notionalUsd": 7.1841735831420115,
+        "topThreeShare": 1,
+        "reversalShare": 0.47440277037066775,
+        "pairCount": 2,
+        "topWallets": [
+          {
+            "address": "Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA",
+            "usd": 7.1841735831420115,
+            "trades": 12,
+            "share": 1
+          }
+        ],
+        "examples": [
+          {
+            "address": "Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA",
+            "elapsedSeconds": 2,
+            "usd": 2.9465166095956956
+          },
+          {
+            "address": "Gygj9QQby4j2jryqyqBHvLP7ctv2SaANgh4sCb69BUpA",
+            "elapsedSeconds": 2,
+            "usd": 0.4616752410706411
+          }
+        ],
+        "firstTrade": "2026-12-03T11:44:02.000Z",
+        "lastTrade": "2026-12-03T11:44:17.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 2.067230577944054,
+            "sell": 5.116943005197957
+          }
+        ]
+      },
+      "status": "age-gap",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "ETNry9ajxmUrL63oKmPfqz4cpBoprrcf3vVnTzC9FQjL",
+      "name": "BFROST / SOL",
+      "baseSymbol": "BFROST",
+      "quoteSymbol": "SOL",
+      "baseMint": "3j7MJmazGB554e6Dp6LkL8F8q5BuZqAgQuLERHHBmoon",
+      "venue": "PumpSwap",
+      "segment": "New",
+      "createdAt": "2026-12-03T11:43:52Z",
+      "liquidityUsd": 75107.532930765,
+      "volume24h": 993.7906995704,
+      "swaps24h": 20,
+      "traders24h": 18,
+      "metrics": {
+        "score": null,
+        "tradeCount": 29,
+        "attributedCount": 29,
+        "attributedShare": 1,
+        "walletCount": 25,
+        "notionalUsd": 2135.204936286249,
+        "topThreeShare": 0.38078210872523205,
+        "reversalShare": 0.271023503071562,
+        "pairCount": 4,
+        "topWallets": [
+          {
+            "address": "27ULk3Tvcb97X1nRVAcu9Ft9heYwQNRnRRyS2oivHFZA",
+            "usd": 377.91517570985764,
+            "trades": 2,
+            "share": 0.1769924606708542
+          },
+          {
+            "address": "AE9waz4LEDPFSuwfyyLmXViXt1zewrfKxJ7odFsjRf7t",
+            "usd": 224.4942268358394,
+            "trades": 1,
+            "share": 0.10513942854885915
+          },
+          {
+            "address": "5GeWwYYDainis3QRqvgQrbike8BJQALtWV8GiRuKZcDn",
+            "usd": 210.63843565390567,
+            "trades": 1,
+            "share": 0.09865021950551876
+          }
+        ],
+        "examples": [
+          {
+            "address": "27ULk3Tvcb97X1nRVAcu9Ft9heYwQNRnRRyS2oivHFZA",
+            "elapsedSeconds": 3,
+            "usd": 377.91517570985764
+          },
+          {
+            "address": "61UGF5dbsGY67MNbj2W35c1QzCsh1wpBicJNvPtdZkHK",
+            "elapsedSeconds": 4,
+            "usd": 126.77765310578701
+          }
+        ],
+        "firstTrade": "2026-12-03T11:43:52.000Z",
+        "lastTrade": "2026-12-03T11:44:17.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 1844.5749490777794,
+            "sell": 290.6299872084694
+          }
+        ]
+      },
+      "status": "age-gap",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    },
+    {
+      "address": "GL8sd8qqJAY2nKcvhtoq2BheB8za6G9Pp5XTdQocWgtw",
+      "name": "QDAY / SOL",
+      "baseSymbol": "QDAY",
+      "quoteSymbol": "SOL",
+      "baseMint": "AcjniaLiTcvnFCKV6sW2BtJjgVd9M9fYD9mo2cBA6cYz",
+      "venue": "Pump.fun",
+      "segment": "New",
+      "createdAt": "2026-12-03T11:43:48Z",
+      "liquidityUsd": 1794.634,
+      "volume24h": 951.0987587693,
+      "swaps24h": 18,
+      "traders24h": 10,
+      "metrics": {
+        "score": null,
+        "tradeCount": 22,
+        "attributedCount": 22,
+        "attributedShare": 1,
+        "walletCount": 12,
+        "notionalUsd": 1170.098655482525,
+        "topThreeShare": 0.5287613897067579,
+        "reversalShare": 0.6876303351306396,
+        "pairCount": 8,
+        "topWallets": [
+          {
+            "address": "Aqje5DsN4u2PHmQxGF9PKfpsDGwQRCBhWeLKHCFhSMXk",
+            "usd": 351.82014122278395,
+            "trades": 3,
+            "share": 0.30067562215743293
+          },
+          {
+            "address": "ApeEifQPXuLFuMWU1HaKmKPZGfiXuLNG587iQDeu9s1g",
+            "usd": 143.4834686880314,
+            "trades": 2,
+            "share": 0.1226251034609229
+          },
+          {
+            "address": "8LYot1iEDnMiZzEG5ynhifMwQxu8LaMCSoKhiCsjAW1F",
+            "usd": 123.39938125613341,
+            "trades": 2,
+            "share": 0.10546066408840203
+          }
+        ],
+        "examples": [
+          {
+            "address": "ApeEifQPXuLFuMWU1HaKmKPZGfiXuLNG587iQDeu9s1g",
+            "elapsedSeconds": 15,
+            "usd": 143.4834686880314
+          },
+          {
+            "address": "8LYot1iEDnMiZzEG5ynhifMwQxu8LaMCSoKhiCsjAW1F",
+            "elapsedSeconds": 10,
+            "usd": 123.39938125613341
+          }
+        ],
+        "firstTrade": "2026-12-03T11:43:48.000Z",
+        "lastTrade": "2026-12-03T11:44:11.000Z",
+        "activity": [
+          {
+            "time": "2026-12-03T11:14:24.729Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:16:17.230Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:18:09.731Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:20:02.232Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:21:54.733Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:23:47.234Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:25:39.735Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:27:32.236Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:29:24.737Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:31:17.238Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:33:09.739Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:35:02.240Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:36:54.741Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:38:47.242Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:40:39.743Z",
+            "buy": 0,
+            "sell": 0
+          },
+          {
+            "time": "2026-12-03T11:42:32.244Z",
+            "buy": 591.2170646961476,
+            "sell": 578.8815907863774
+          }
+        ]
+      },
+      "status": "age-gap",
+      "mint": {
+        "mintAuthority": null,
+        "freezeAuthority": null,
+        "program": "Token-2022",
+        "extensions": [
+          "metadataPointer",
+          "tokenMetadata"
+        ]
+      }
+    }
+  ]
+}
