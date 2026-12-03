@@ -2,7 +2,7 @@
 
 PoolSignal gives researchers a first pass at Solana DEX trading activity. It shows whether observed volume is concentrated among a few addresses and identifies comparable opposite swaps placed close together. The pool detail also displays the base-token mint and freeze authorities retrieved from Solana mainnet.
 
-The included snapshot is generated from live sources. The [public demo](https://poolsignal-longtail-2026.carelessfish.chatgpt.site) and local viewer open the same snapshot, so reviewers can explore it without credentials. The snapshot timestamp is visible. The Analytics, Data & Media entry focuses on explaining the evidence behind a score.
+The [public demo](https://poolsignal-longtail-2026.carelessfish.chatgpt.site) and local viewer open the same timestamped snapshot, so reviewers can explore it without credentials. The [79-second demo video](https://youtu.be/r_etMXn_Znc) shows how to read the score and its evidence. PoolSignal was built on December 3, 2026 for the Long Tail Analytics, Data & Media track.
 
 ## Run it locally
 
@@ -55,3 +55,13 @@ The pool and its token accounts are Solana-native addresses. The capture fetches
 | Display bands | Scores below 35 are lower, 35–54 are watch, and 55–100 are elevated. These bands are screening conventions. |
 
 If the cursor cap is reached before the beginning of the window, the app displays the partial evidence and leaves the pool unscored. The New pools view also includes pools that launched during the window. Their observed trades remain visible while their scores stay unavailable. CoinGecko’s reported 24-hour market volume and liquidity are shown separately. The app highlights a gap when sampled notional materially exceeds the 24-hour rollup, because those feeds can update at different times. Addresses can represent aggregators, bots, or several independently managed accounts. Looking at reversals and concentration helps choose a pool to investigate. Inferring intent or identifying coordinated activity requires additional evidence. The captured universe consists of a small set of trending and new pools and is intended to illustrate comparisons within the watchlist.
+
+## Screenshots
+
+Market data and trade samples powered by [CoinGecko API](https://www.coingecko.com/en/api). Mint controls queried from Solana mainnet RPC.
+
+![Pool explorer with the scored Solana pools and observation timestamp](media/01-pool-explorer.png)
+
+![Pool detail with matched swaps, trading volume and on-chain mint controls](media/02-pool-evidence.png)
+
+![Mobile pool detail showing trades from a pool still too new to score](media/03-mobile.png)
